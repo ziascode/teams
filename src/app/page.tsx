@@ -52,10 +52,11 @@ const teamMembers = [
         email: "owais.hikmat@pennyappeal.ca",
         image: "https://pennyappeal.ca/wp-content/uploads/2025/02/owais.jpg",
         quote: "Outside of your comfort zone is where magic happens.",
-      },{
+      },
+      {
         name: "Ahmad Hamad",
         position: "Director of Programs",
-                email: "ahmad.hamad@pennyappeal.ca",
+        email: "ahmad.hamad@pennyappeal.ca",
 
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Untitled-design-10.png",
@@ -67,12 +68,11 @@ const teamMembers = [
   {
     category: "Programs",
     members: [
-      
       {
         name: "Saba Durrani",
         position: "Programs Manager",
-        image:
-"https://pennyappeal.ca/wp-content/uploads/2026/08/Saba-PNG.png",      },
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Saba-PNG.png",
+      },
 
       {
         name: "Nimco Mohamed",
@@ -86,13 +86,6 @@ const teamMembers = [
         position: "Program Advisor",
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/09/Untitled-design.jpg",
-        quote: "Think outside the box",
-      }, 
-      {
-        name: "Jenan Ghaly",
-        position: "Programs Support Officer",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Jenan-PNG.png",
         quote: "Think outside the box",
       },
     ],
@@ -110,8 +103,7 @@ const teamMembers = [
       {
         name: "Zia Yousaf",
         position: "Web Manager",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Zia-PNG.png",
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Zia-PNG.png",
         quote: "It is what it is...",
       },
       {
@@ -121,13 +113,14 @@ const teamMembers = [
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Firaz-PNG.png",
         quote: "Designing like there's no ctrl+z",
       },
-       {
+      {
         name: "Jasmeet Kaur",
         position: "Web Developer",
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Jasmeet-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
-      },{
+      },
+      {
         name: "Sumit Yadav",
         position: "Marketing and Communication Specialist",
         image:
@@ -162,7 +155,6 @@ const teamMembers = [
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/11/Monazza_PNG.png",
       },
-     
     ],
   },
   {
@@ -171,8 +163,7 @@ const teamMembers = [
       {
         name: "Tazmin Keval",
         position: "Senior Manager – Major Gifts and Donor Relations",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Taz-PNG.png",
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Taz-PNG.png",
         quote: "Kindness is contagious",
       },
       {
@@ -182,25 +173,24 @@ const teamMembers = [
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Mahmoud-PNG.png",
         quote: "Let's do this!",
       },
-    
-      {
-        name: "Amtul Raheem",
-        position: "Donor Care Specialist",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Amtul-PNG.png",
-        quote: "It’s only a crazy dream until you do it!",
-      },
       {
         name: "Rafa Sidat",
         position: "Donor Care Specialist",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Rafa-PNG.png",
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Rafa-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
-      }, {
-        name: "Labeeque Majeed",
+      },
+      {
+        name: "Hassan Kaleem",
         position: "Donor Care Specialist",
         image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Labeeque-PNG.png",
+          "https://pennyappeal.ca/wp-content/uploads/2026/12/Hassan-Kaleem_PNG.png",
+        quote: "It’s only a crazy dream until you do it!",
+      },
+      {
+        name: "Hasham Siddique",
+        position: "Donor Care Specialist",
+        image:
+          "https://pennyappeal.ca/wp-content/uploads/2026/12/Hasham-Siddique_PNG.png",
         quote: "It’s only a crazy dream until you do it!",
       },
     ],
@@ -227,7 +217,6 @@ const teamMembers = [
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Maresa-PNG.png",
       },
-     
     ],
   },
 
@@ -244,8 +233,7 @@ const teamMembers = [
       {
         name: "Alexandre Marier-Poulin",
         position: "Regional Manager - Quebec",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Alex-PNG.png",
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Alex-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
       },
       {
@@ -260,8 +248,8 @@ const teamMembers = [
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Mohsin-PNG.png",
       },
-     
-       {
+
+      {
         name: "Muhammad Mauthoor",
         position: "Influencer Relations & Partnerships Manager",
         image:
@@ -271,8 +259,7 @@ const teamMembers = [
       {
         name: "Mark Strong",
         position: "Community Engagement Manager",
-        image:
-          "https://pennyappeal.ca/wp-content/uploads/2026/08/Mark-PNG.png",
+        image: "https://pennyappeal.ca/wp-content/uploads/2026/08/Mark-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
       },
       {
@@ -281,7 +268,8 @@ const teamMembers = [
         image:
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Ammar-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
-      }, {
+      },
+      {
         name: "Abdul Rahman",
         position: "Fund Development Coordinator",
         image:
@@ -295,7 +283,7 @@ const teamMembers = [
           "https://pennyappeal.ca/wp-content/uploads/2026/08/Amaan-PNG.png",
         quote: "It’s only a crazy dream until you do it!",
       },
-       {
+      {
         name: "Tameem Ahmad",
         position: "Fundraising Representative",
         image:
